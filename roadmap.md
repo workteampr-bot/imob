@@ -1,0 +1,80 @@
+# Implementação
+- [x] Renovar início institucional sem imóveis, com história, valores e contato; sem depoimentos nesta etapa. Imagem, navegação e telas de 360/440/1280/1920px conferidas sem erros.
+- [x] Acelerar captura de selfie em reserva e locação e simplificar a análise visual; 12 testes aprovados, detector real capturou em 1,8s e análise real levou 2,4s, sem assinar contrato ou disparar SMS real.
+- [x] Ocultar contratos e boletos de reserva no portal ao enviar locação, preservando histórico no painel e liberação de caução; 14 testes aprovados e portal autenticado real exibiu locação sem contrato ou boletos de reserva.
+- [x] Separar envio direto da pré-visualização; 17 testes aprovados e painel autenticado confirmou envio sem janela, com requisição de criação bloqueada no teste para não criar contrato nem disparar SMS real.
+- [x] Trocar Enviar contrato por Cancelar contrato após envio confirmado, com confirmação e proteção de contratos assinados; 14 testes aprovados, painel autenticado e celular conferidos, sem enviar ou cancelar contratos reais.
+- [x] Liberar boletos de caução pela aba locação sem enviar contrato; teste real no painel e portal do titular, boleto temporário removido e liberações reais restauradas após teste, nenhum contrato ou SMS enviado.
+- [x] Chat de comandos na aba de locação: conversa temporária por cliente, alterações salvas com revisão e base atual; comandos reais excluíram cláusula 11/subitens e adicionaram seis meses negociados por R$ 12.000; salvamento, releitura e PDF verificados, rascunho de teste restaurado e nenhum contrato enviado.
+- [x] Exibir comprovantes privados com X e confirmação, avisar corretor por SMS após persistir cada anexo e concluir mensagem após todos os comprovantes de reserva; 13 testes aprovados e portal real com duas prévias, mensagem e confirmação do X conferidos sem excluir arquivos reais.
+- [x] Limitar aviso SMS de visualização a uma vez por contrato, respeitando registros antigos e concorrência; 11 testes aprovados e reabertura autenticada do portal sem novo evento (contagem permaneceu 19).
+- [x] Concluir assinatura automaticamente por SMS e selfie aceita; contrato elegível do Victor corrigido com data real preservada, 21 testes aprovados e portal autenticado conferido: contrato recolhido, dois boletos visíveis e PDF reabre.
+- [x] Recolher automaticamente contrato concluído e destacar pagamentos liberados; 11 testes aprovados, recolhimento/reabertura verificados no navegador, sem alterar bloqueio de selfie pendente. Assinatura real continua dependendo de ação autorizada do cliente.
+- [x] Remover frase de conferência pendente do PDF e melhorar nitidez da prévia sem alterar status de assinatura; oito testes aprovados, ambos os PDFs conferidos e prévia validada em 3x sem erros no navegador.
+- [x] Incluir métodos selfie/SMS e data/horário reais junto ao código abaixo da assinatura; 12 testes e ambos os PDFs conferidos, reserva sem página extra, mantendo conferência pendente distinta de assinatura concluída.
+- [x] Encaixar assinatura nominal e somente código único no rodapé disponível, sem página extra de autenticação na reserva.
+- [x] Remover bloco explicativo externo de autenticação e mostrar resumo compacto abaixo do nome/CPF na assinatura dos dois contratos; conferência facial pendente não aparece validada.
+- [x] Remover definitivamente a janela Sua selfie; verificação e recusa permanecem na câmera automática.
+- [x] Exibir na lista de Locações que o cliente visualizou o contrato de reserva usando evento persistido do contrato correspondente e atualização periódica.
+- [x] Remover Continuar da câmera frontal e aceitar rosto próximo totalmente visível para captura automática, preservando a captura manual de documentos.
+- [x] Espelhar prévia da selfie, remover Cancelar, centralizar Continuar e capturar automaticamente um único rosto enquadrado e estável, sem substituir validação no envio.
+- [x] Reabrir a câmera após selfie recusada e exibir o motivo abaixo do círculo; preservar validação e confirmação SMS.
+- [x] Reorganizar contrato no topo, botão Assinar, SMS central seguido de selfie com detecção de rosto humano e registro de autenticação abaixo do nome; 21 testes aprovados, imagem sem rosto rejeitada em análise real e janelas verificadas com SMS simulado, mantendo identidade pendente.
+- [ ] Verificar assinatura completa com SMS e selfie reais: depende de ação autorizada do cliente; nenhum contrato real foi assinado e nenhuma identidade foi declarada validada.
+- [x] Implementar SMS de aprovação ao criar/enviar contrato e histórico privado no painel com horário, contrato visualizado, confirmação de assinatura por SMS pendente e código completo do boleto copiado; falhas de SMS não desfazem contratos.
+- [ ] Verificar entrega real dos novos SMS de aprovação e eventos: depende de envio de contrato e ações autorizadas do cliente; nenhum SMS de teste enviado a clientes reais.
+- [x] Ajustar parágrafo inicial da reserva com OBS entre parênteses, nomes com iniciais maiúsculas e contratos sem logomarca; testes e PDFs conferidos sem enviar documentos.
+- [x] Aplicar portal compacto da referência e seção 2ª via com contatos da configuração; sessão real conferida em computador/celular, e-mail disponível e WhatsApp condicionado ao número cadastrado, sem criar cobrança nem inventar confirmação de documentos.
+- [x] Adicionar OBS por imóvel no painel, somente nos novos contratos de reserva/locação; salvamento e releitura autenticados e prévias reais verificados, exemplo removido após teste; cinco testes e quatro páginas PDF conferidos sem cortes ou sobreposição, nenhum contrato enviado.
+- [x] Renovar apresentação do portal do cliente, remover observação de renda e colocar análise no topo com barra degradê animada; portal autenticado com dados reais conferido em computador/celular sem erros ou excesso horizontal, preservando pagamentos e assinatura.
+- [x] Excluir cliente por completo, incluindo conta de acesso e arquivos; exclusão real autenticada de conta temporária verificada com ficha, recuperação e avisos removidos, sem apagar cliente real.
+- [x] Corrigir lápis após entrada no adminxd; entrada real, abertura do editor e lápis na ficha verificados.
+- [x] Tratar recadastro com conta existente exigindo senha atual e titular correspondente; sete testes aprovados, sem alterar a senha real do cliente.
+- [ ] Verificar continuação real do recadastro desse cliente: depende de ele inserir a senha atual; nenhuma senha foi alterada.
+- [x] Aplicar Nossa História enviada em Quem somos; upload TXT real e títulos/destaques verificados, edição direta bloqueada e formulário manual preserva história; dez testes aprovados.
+- [x] Ampliar editor direto para títulos/apresentação das páginas e botões de contato e atalhos da página inicial; renomear, ocultar para visitantes e restaurar verificados com salvamento real, sem alterar ações essenciais.
+- [x] Remover botão Clientes cadastrados e abrir Locações como primeira aba padrão; entrada autenticada e recarregamento verificados, avisos sonoros preservados.
+- [x] Adicionar edição direta dos textos configuráveis com lápis exclusivo da sessão adminxd; salvar e reler alteração real, cancelar, restaurar texto, sair e verificar ocultação para visitantes; celular sem excesso horizontal.
+- [x] Aplicar globalmente paleta ALLI Imóveis; 10 páginas e painel autenticado verificados, tablet/celular sem excesso horizontal e contrastes principais acima de 4,5:1.
+- [x] Adicionar uploads PNG e TXT em Conteúdo; uploads reais e leitura confirmados no painel autenticado, identidade/dados compartilhados pelo site e logo incorporada nos novos contratos, preservando enviados.
+- [x] Reorganizar contratos e boletos do cliente em Locações conforme referência, mantendo cores e regras; abas, linhas de campos e inclusão na página verificadas em computador/celular.
+- [x] Após renda recebida, abrir portal usando sessão existente; exibir imóvel, valores e situação Em análise amarela; oito testes aprovados.
+- [ ] Verificar envio de renda até portal com cliente real: a sessão de teste disponível não foi reconhecida pelo acesso; depende de cliente entrar na prévia.
+- [x] Trocar login para CPF, remover iniciar ficha e redefinir senha por SMS no celular cadastrado; regras e tela verificadas em computador/celular.
+- [ ] Verificar acesso CPF e redefinição real por SMS: depende de cliente autorizado com senha e celular, sem alterar a senha de clientes reais durante teste.
+- [x] Remover confirmação de e-mail após senha; ativar acesso no cadastro e manter sessão antes de documentos. Cadastro real completo depende de celular autorizado.
+- [x] Aplicar modelos dos PDFs à prévia e download; prazo de 12/36 meses e entrada na locação e caução somada dos boletos de caução; PDFs revisados visualmente, corrigida página extra da reserva.
+- [ ] Verificar criação e download do contrato com cliente real: não há propostas no banco atual; depende de cadastro e dados da imobiliária preenchidos.
+- [x] Celular privado do corretor no topo do painel e SMS para cadastro concluído, contrato visualizado, boleto copiado e assinatura confirmada; campo verificado em computador/celular e sete testes aprovados.
+- [ ] Verificar entrega real dos avisos ao corretor e ações autenticadas do cliente: depende do celular do corretor cadastrado e de cliente autorizado com contrato/boleto.
+- [x] Separar contratos de reserva/locação com pré-visualização antes de enviar, e boletos de reserva (aluguel/condomínio) e caução com +; painel autenticado e prévia real verificados, 15 testes aprovados, sem enviar cobranças ou contratos reais.
+- [ ] Disponibilizar contratos aos clientes: a configuração da imobiliária está vazia; preencher os dados em Conteúdo antes de enviar.
+- [x] Adicionar X vermelho com confirmação para excluir o cadastro do cliente em Locações e Clientes cadastrados; abertura e cancelamento verificados no painel autenticado, sem apagar clientes reais.
+- [x] Após senha, pedir identificação (Passaporte/CNH/RG/CIN) e depois renda, com câmera e upload de foto/PDF nas duas etapas; 17 testes aprovados, captura/envio reais dependem de cliente autorizado.
+- [x] Pedir senha e confirmação após SMS, validar oito caracteres, maiúscula e especial, e notificar somente após criar acesso; nove testes e validação visual aprovados; teste real completo depende de celular autorizado.
+- [x] Adicionar clientes confirmados por SMS no painel, atualizar lista e emitir beep para novos cadastros; painel autenticado e ativação sonora verificados, regras testadas.
+- [x] Confirmar automaticamente o SMS ao preencher os seis dígitos; entrega e confirmação reais dependem do teste autorizado abaixo.
+- [x] Restaurar endereço atual na ficha com rua, bairro e cidade/UF pelo CEP; consulta real e limpeza ao trocar CEP verificadas, 25 testes aprovados.
+- [x] Formatar e validar CPF, formatar celular sem 55 visível e renda em reais; remover endereço atual da ficha; digitação verificada com 18 testes aprovados.
+- [x] Exigir código na ficha e preencher endereço, aluguel e condomínio sem edição; código real e inválido verificados, com 13 testes aprovados e valores relidos no salvamento.
+- [x] Mostrar em /imoveis apenas o imóvel correspondente ao código informado; verificado com código real, código parcial e busca vazia.
+- [x] Mostrar barra de envio de 0 a 100% ao importar imóveis, por bytes enviados; início e falha verificados no painel, conclusão reservada ao salvamento.
+- [x] Preencher também o bairro pelo CEP na importação; verificado no painel autenticado e em seis testes.
+- [ ] Corrigir bairros do lote RJGG já cadastrado: a consulta atual não encontrou imóveis no banco disponível.
+- [x] Preencher ruas pelo CEP do SQLite nas próximas importações e corrigir os cinco imóveis RJGG; consulta e leitura verificadas no painel autenticado, com testes aprovados.
+- [x] Implementar importação em lote ZIP + SQLite; importar e reler os cinco imóveis RJGG com 96 fotos, um vídeo e códigos públicos únicos de seis caracteres; verificar edição e celular, com 16 testes aprovados.
+- [x] Integrar aba Imóveis dedicada e inicial em /adminxd; verificar entrada real, abertura do cadastro e navegação no celular.
+- [x] Tratar falhas de acesso no painel: prévia mostra a entrada e o aviso, sem carregamento infinito nem erros não tratados.
+- [ ] Atualizar o painel publicado: SESSION_SECRET e ADMIN_PASSWORD atualizadas, entrada autenticada verificada na prévia; depende de publicação.
+- [x] Implementar ficha, documentos, renda, criação de senha e entrada do cliente, sem perfil adicional.
+- [x] Implementar área do cliente: proposta, códigos de pagamento, PDFs de referência, comprovantes e contratos.
+- [x] Conectar DisparoPro; confirmação por SMS e selfie permanecem pendentes de conferência facial, sem simular biometria.
+- [x] Regras contratuais do arquivo enviado com nove testes e documentos privados.
+- [ ] Verificar cadastro, envio real de SMS e área do cliente ponta a ponta: sessão configurada; depende de cliente e celular autorizados para teste.
+- [ ] Verificação facial automática: DisparoPro documenta SMS, não biometria; depende de serviço autorizado pelo usuário.
+- [x] Página inicial com apresentação e imóveis em destaque.
+- [x] Catálogo em /imoveis com busca por código e links para os detalhes.
+- [x] Preservar fotos, vídeo e página institucional.
+- [x] Usar o WhatsApp configurado no painel em todos os contatos.
+- [x] Verificar navegação, estados da busca e apresentação em computador e celular; quatro testes de regras aprovados.
+- [ ] Verificar busca e abertura pública de um imóvel real: cinco imóveis importados como ocultos; depende da conferência e publicação pelo usuário.
